@@ -1,0 +1,11 @@
+{
+  "name": "db-backup-wizard",
+  "version": "1.0.0",
+  "description": "Encrypted, automated backups for databases to S3.",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "author": "P1Piyush",
+  "license": "MIT"
+}
